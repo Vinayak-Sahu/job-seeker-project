@@ -17,6 +17,25 @@ All of this is tied together by **`run_pipeline.py`**, which executes these step
 
 ---
 
+## 🔌 APIs Used
+
+This project runs entirely on free-tier and open-source APIs:
+*   **DuckDuckGo Search API (`ddgs`):** Programmatically queries search indexes to locate listings on target job portals without requiring API keys or developer accounts.
+*   **Gmail SMTP SSL API (`smtplib`):** Connects securely to Google's SMTP servers to authenticate and deliver the HTML newsletter daily.
+*   **HTTP/HTTPS Web APIs (`requests`):** Executes real-time status and redirect checks on job URLs to filter out expired listings dynamically.
+
+---
+
+## 💰 100% Free to Run
+
+There are **no hidden costs or subscriptions** required to run this project:
+*   **No Paid Scrapers:** Uses open-source searching rather than paid proxy networks or web scraping platforms.
+*   **No Email Costs:** Uses standard Gmail SMTP, which has zero delivery fees for personal automation.
+*   **No Hosting Fees:** Runs entirely on your local machine using built-in task schedulers.
+
+---
+
+
 ## 🚀 Step-by-Step Setup Guide
 
 Follow these steps in order to set up and run the project on your machine.
